@@ -3,7 +3,7 @@
 – CRAN (Comprehensive R Archive Network)
 – http://www.cran.r-project.org
 – Base System : R 프로그램
-– Package : R 함수, 데이터, 컴파일 된 코드를 모아 놓은 것
+– Package : R 함수, 데이터, 컴파일된 코드를 모아 놓은 것
 
 • R Studio
 – R을 쉽게 사용할 수 있는 IDE 소프트웨어
